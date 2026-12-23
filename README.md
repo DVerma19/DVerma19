@@ -1,30 +1,19 @@
 # Dhruv Verma
 
-**Software Engineer | Applied AI, Backend & Full-Stack Development**
+**Software engineer · Applied AI · Backend & full-stack development**
 
-Based in Finland.
+I build software for problems that require careful reasoning, reliable systems and thoughtful engineering. Based in Finland, with a master's degree in Cognitive Computing and Collective Intelligence.
 
-I enjoy building systems that turn complex operational problems into usable software. My experience spans aviation workforce planning, healthcare technology and applied AI, with a master's degree in Cognitive Computing and Collective Intelligence.
+## Selected projects
 
-My current interests are context-aware AI systems, reliable backend architectures, constraint-based optimization and explainable decision-making.
-
-## Selected engineering projects
-
-| Project | What it demonstrates |
+| Project | Focus |
 | --- | --- |
-| [**Digital Humans**](https://github.com/DVerma19/digital-humans) | A C++23 procedural world simulation prototype with deterministic generation, Vulkan terrain visualization and automated regression tests. |
-| [**Narrative System**](https://github.com/DVerma19/narrative-system) | A Python/Pydantic prototype for structured narrative state, schema validation and persistence design. |
-| [**Full Stack Open**](https://github.com/DVerma19/FullStackOpen2021) | Full-stack web development coursework from the University of Helsinki. |
+| [Digital Humans](https://github.com/DVerma19/digital-humans) | Deterministic procedural world generation, C++23, Vulkan and regression testing. |
+| [Narrative System](https://github.com/DVerma19/narrative-system) | Structured state and context modeling with Python, Pydantic and a relational schema design. |
 
-The repositories above describe their current scope and implementation status. Proprietary work and private projects are not included.
+## Technical interests
 
-## Technical focus
+Applied AI and context engineering · Backend systems · Constraint-based optimization · Explainable decision-making
 
-- **Software development:** Python, Java, TypeScript, JavaScript, Node.js, React, REST APIs and PostgreSQL
-- **Applied AI:** LLM integration, agent workflows, retrieval and context engineering
-- **Optimization:** constraint-based scheduling, computational modeling and explainable decisions
-- **Engineering:** Docker, Git, automated testing, data validation and asynchronous messaging
+**Languages & tools:** Python, Java, TypeScript, React, Node.js, PostgreSQL, Docker, Azure
 
-Interested in building reliable, maintainable software with collaborative engineering teams, particularly in applied AI, backend engineering and optimization.
-
-[Explore my public repositories](https://github.com/DVerma19?tab=repositories)
