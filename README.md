@@ -1,26 +1,30 @@
 # Dhruv Verma
 
-**Software Engineer · Applied AI · Backend and Full-Stack Development**
+**Software Engineer | Applied AI, Backend & Full-Stack Development**
 
-Helsinki, Finland
+Based in Finland.
 
-I build software that turns complex technical and domain problems into practical systems. My professional experience includes aviation software, optimization, full-stack development and healthcare technology. I hold a master's degree in Cognitive Computing and Collective Intelligence, and my independent work explores structured reasoning, explainable systems and reproducible computational models.
+I enjoy building systems that turn complex operational problems into usable software. My experience spans aviation workforce planning, healthcare technology and applied AI, with a master's degree in Cognitive Computing and Collective Intelligence.
 
-## Selected projects
+My current interests are context-aware AI systems, reliable backend architectures, constraint-based optimization and explainable decision-making.
 
-| Project | Focus |
+## Selected engineering projects
+
+| Project | What it demonstrates |
 | --- | --- |
-| [Digital Humans](https://github.com/DVerma19/digital-humans) | C++23 procedural world simulation, deterministic generation, Vulkan visualization and regression testing |
-| [Narrative System](https://github.com/DVerma19/narrative-system) | Python and Pydantic design for structured narrative state, schema validation and Mermaid diagrams |
-| [Full Stack Open](https://github.com/DVerma19/FullStackOpen2021) | University of Helsinki coursework in modern web development |
+| [**Digital Humans**](https://github.com/DVerma19/digital-humans) | A C++23 procedural world simulation prototype with deterministic generation, Vulkan terrain visualization and automated regression tests. |
+| [**Narrative System**](https://github.com/DVerma19/narrative-system) | A Python/Pydantic prototype for structured narrative state, schema validation and persistence design. |
+| [**Full Stack Open**](https://github.com/DVerma19/FullStackOpen2021) | Full-stack web development coursework from the University of Helsinki. |
 
-## Technical interests
+The repositories above describe their current scope and implementation status. Proprietary work and private projects are not included.
 
-- Backend and full-stack engineering: Python, Java, Node.js, React, TypeScript, REST APIs and PostgreSQL
-- Applied AI: LLM integration, agent architectures, contextual reasoning and explainable AI
-- Optimization and software research: constraint-based scheduling, computational modeling and reproducibility
-- Engineering practices: modular architecture, automated testing, Git and Docker
+## Technical focus
 
-I'm interested in collaborative engineering teams building reliable, useful software, especially opportunities in Finland involving software development, applied AI, backend systems or optimization.
+- **Software development:** Python, Java, TypeScript, JavaScript, Node.js, React, REST APIs and PostgreSQL
+- **Applied AI:** LLM integration, agent workflows, retrieval and context engineering
+- **Optimization:** constraint-based scheduling, computational modeling and explainable decisions
+- **Engineering:** Docker, Git, automated testing, data validation and asynchronous messaging
+
+Interested in building reliable, maintainable software with collaborative engineering teams, particularly in applied AI, backend engineering and optimization.
 
 [Explore my public repositories](https://github.com/DVerma19?tab=repositories)
